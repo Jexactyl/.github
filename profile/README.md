@@ -1,9 +1,3 @@
-# We are Jexactyl.
+# Jexpanel has moved!
 
-Jexactyl is an open-source, feature-rich fork of [Pterodactyl](https://pterodactyl.io) which includes several features and improvements over existing software.
-
-***
-
-Head to the [Jexactyl Documentation](https://docs.jexactyl.com) in order to get started with Jexactyl.
-
-*A project by [@Cam White](https://github.com/camwhi-te)*
+You can find it under the new repository on my personal account [here](https://github.com/camwhi-te/jex).
